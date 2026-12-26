@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-label="Spam Detection and ML Capstone: 97 percent accuracy on 1,115 test messages. Naive Bayes, scikit-learn, Gradio">
+<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif}.f{animation:f 4s ease-in-out infinite}@keyframes f{50%{opacity:.4}}@media(prefers-reduced-motion:reduce){*{animation:none!important}.m{display:none}}</style>
+<rect width="480" height="270" rx="16" fill="#14211d"/>
+<text x="26" y="44" font-size="23" font-weight="700" fill="#f7f3e8">Spam Detection</text>
+<g><rect x="305" y="70" width="145" height="19" rx="9.5" fill="#8fc7ae" fill-opacity="0.35"/></g><g><rect x="305" y="98" width="120" height="19" rx="9.5" fill="#8fc7ae" fill-opacity="0.35"/></g><g><rect x="305" y="126" width="135" height="19" rx="9.5" fill="#ee7b5b" fill-opacity="0.95"/></g><g><rect x="305" y="154" width="105" height="19" rx="9.5" fill="#8fc7ae" fill-opacity="0.35"/></g>
+<text x="26" y="150" font-size="56" font-weight="700" fill="#f4b860">97%</text>
+<text x="26" y="184" font-size="18" fill="#f7f3e8">accuracy on 1,115 test messages</text>
+<path d="M26 208H454" stroke="#5d8f7b" stroke-opacity=".5"/>
+<text x="26" y="241" font-size="17" fill="#b9cbc3">Naive Bayes, scikit-learn, Gradio</text>
+</svg>

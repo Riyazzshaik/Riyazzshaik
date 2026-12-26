@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-label="NLP Text Summariser: T5 dialogue summarisation pipeline. PyTorch, Hugging Face, FastAPI">
+<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif}.f{animation:f 4s ease-in-out infinite}@keyframes f{50%{opacity:.4}}@media(prefers-reduced-motion:reduce){*{animation:none!important}.m{display:none}}</style>
+<rect width="480" height="270" rx="16" fill="#14211d"/>
+<text x="26" y="44" font-size="23" font-weight="700" fill="#f7f3e8">NLP Text Summariser</text>
+<rect x="290" y="72" width="70" height="6" rx="3" fill="#5d8f7b"/><rect x="290" y="87" width="62" height="6" rx="3" fill="#5d8f7b"/><rect x="290" y="102" width="70" height="6" rx="3" fill="#5d8f7b"/><rect x="290" y="117" width="55" height="6" rx="3" fill="#5d8f7b"/><rect x="290" y="132" width="68" height="6" rx="3" fill="#5d8f7b"/><rect x="290" y="147" width="40" height="6" rx="3" fill="#5d8f7b"/><path d="M372 112h16m-6-6l6 6-6 6" stroke="#f7f3e8" stroke-width="2.5" fill="none"/><rect class="f" x="400" y="102" width="52" height="7" rx="3.5" fill="#f4b860"/><rect class="f" x="400" y="117" width="38" height="7" rx="3.5" fill="#f4b860"/>
+<text x="26" y="150" font-size="56" font-weight="700" fill="#f4b860">T5</text>
+<text x="26" y="184" font-size="18" fill="#f7f3e8">dialogue summarisation pipeline</text>
+<path d="M26 208H454" stroke="#5d8f7b" stroke-opacity=".5"/>
+<text x="26" y="241" font-size="17" fill="#b9cbc3">PyTorch, Hugging Face, FastAPI</text>
+</svg>
